@@ -1,0 +1,28 @@
+{
+  "agent_name": "Content Publisher Agent",
+  "agent_id": "699ea5d29978e27918d727a4",
+  "description": "Posts approved content to Twitter with optimized captions and hashtags after user review and approval",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "publish_status": "string",
+    "tweet_url": "string",
+    "published_caption": "string",
+    "published_hashtags": [
+      "string"
+    ],
+    "timestamp": "string",
+    "notes": "string"
+  },
+  "example_response": {
+    "publish_status": "sample string",
+    "tweet_url": "sample string",
+    "published_caption": "sample string",
+    "published_hashtags": [
+      "sample string"
+    ],
+    "timestamp": "sample string",
+    "notes": "sample string"
+  }
+}

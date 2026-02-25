@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input (Session Notes / Commands)",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_planning_manager",
+      "type": "Agent",
+      "label": "Content Planning Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "theme_analyst",
+      "type": "Agent",
+      "label": "Theme Analyst Agent (Sub-Agent)",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "post_generator",
+      "type": "Agent",
+      "label": "Post Generator Agent (Sub-Agent)",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "content_publisher",
+      "type": "Agent",
+      "label": "Content Publisher Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "engagement_optimizer",
+      "type": "Agent",
+      "label": "Engagement Optimizer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output (Calendar / Published / Analytics)",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "content_planning_manager" },
+    { "source": "content_planning_manager", "target": "theme_analyst" },
+    { "source": "theme_analyst", "target": "post_generator" },
+    { "source": "post_generator", "target": "content_planning_manager" },
+    { "source": "content_planning_manager", "target": "output_node" },
+    { "source": "input_node", "target": "content_publisher" },
+    { "source": "content_publisher", "target": "output_node" },
+    { "source": "input_node", "target": "engagement_optimizer" },
+    { "source": "engagement_optimizer", "target": "output_node" }
+  ]
+}

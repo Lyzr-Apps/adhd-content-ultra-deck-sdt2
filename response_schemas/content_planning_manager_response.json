@@ -1,0 +1,78 @@
+{
+  "agent_name": "Content Planning Manager",
+  "agent_id": "699ea5a7e103ca3c647f3248",
+  "description": "Coordinates theme analysis and post generation sub-agents, aggregates output into a structured weekly content calendar with all post drafts",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "weekly_calendar": [
+      {
+        "day": "string",
+        "post_title": "string",
+        "caption": "string",
+        "hashtags": [
+          "string"
+        ],
+        "visual_suggestion": "string",
+        "engagement_hook": "string",
+        "cta": "string",
+        "best_posting_time": "string",
+        "theme": "string",
+        "status": "string"
+      }
+    ],
+    "themes_identified": [
+      {
+        "theme_name": "string",
+        "description": "string",
+        "key_points": [
+          "string"
+        ]
+      }
+    ],
+    "strategy_summary": "string",
+    "content_pillars": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "weekly_calendar": [
+      {
+        "day": "sample string",
+        "post_title": "sample string",
+        "caption": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "visual_suggestion": "sample string",
+        "engagement_hook": "sample string",
+        "cta": "sample string",
+        "best_posting_time": "sample string",
+        "theme": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "themes_identified": [
+      {
+        "theme_name": "sample string",
+        "description": "sample string",
+        "key_points": [
+          "sample string"
+        ]
+      }
+    ],
+    "strategy_summary": "sample string",
+    "content_pillars": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

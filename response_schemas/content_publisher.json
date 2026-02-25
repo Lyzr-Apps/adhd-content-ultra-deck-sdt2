@@ -1,0 +1,15 @@
+{
+  "agent_name": "Content Publisher Agent",
+  "agent_id": "699ea5d29978e27918d727a4",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "publish_status": "string",
+    "tweet_url": "string",
+    "published_caption": "string",
+    "published_hashtags": ["string"],
+    "timestamp": "string",
+    "notes": "string"
+  }
+}

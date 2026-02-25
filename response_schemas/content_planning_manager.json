@@ -1,0 +1,32 @@
+{
+  "agent_name": "Content Planning Manager",
+  "agent_id": "699ea5a7e103ca3c647f3248",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "weekly_calendar": [
+      {
+        "day": "string",
+        "post_title": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "visual_suggestion": "string",
+        "engagement_hook": "string",
+        "cta": "string",
+        "best_posting_time": "string",
+        "theme": "string",
+        "status": "string"
+      }
+    ],
+    "themes_identified": [
+      {
+        "theme_name": "string",
+        "description": "string",
+        "key_points": ["string"]
+      }
+    ],
+    "strategy_summary": "string",
+    "content_pillars": ["string"]
+  }
+}

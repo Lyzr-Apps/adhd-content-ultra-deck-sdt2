@@ -1,0 +1,20 @@
+{
+  "agent_name": "Theme Analyst Agent",
+  "agent_id": "699ea582fef44557ea6f36ce",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "themes": [
+      {
+        "theme_name": "string",
+        "description": "string",
+        "key_points": ["string"],
+        "target_audience_angle": "string",
+        "emotional_hook": "string"
+      }
+    ],
+    "overall_messaging_strategy": "string",
+    "recommended_content_pillars": ["string"]
+  }
+}

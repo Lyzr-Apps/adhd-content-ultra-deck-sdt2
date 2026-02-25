@@ -1,0 +1,58 @@
+{
+  "agent_name": "Engagement Optimizer Agent",
+  "agent_id": "699ea5c2b5af74cec722c9ab",
+  "description": "Analyzes logged engagement metrics (likes, shares, comments, impressions) and provides optimization recommendations for future content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "performance_summary": "string",
+    "top_performing_themes": [
+      "string"
+    ],
+    "recommendations": [
+      {
+        "category": "string",
+        "recommendation": "string",
+        "expected_impact": "string",
+        "priority": "string"
+      }
+    ],
+    "optimal_posting_times": [
+      "string"
+    ],
+    "hashtag_performance": [
+      {
+        "hashtag": "string",
+        "engagement_score": "string",
+        "recommendation": "string"
+      }
+    ],
+    "content_mix_suggestion": "string"
+  },
+  "example_response": {
+    "performance_summary": "sample string",
+    "top_performing_themes": [
+      "sample string"
+    ],
+    "recommendations": [
+      {
+        "category": "sample string",
+        "recommendation": "sample string",
+        "expected_impact": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "optimal_posting_times": [
+      "sample string"
+    ],
+    "hashtag_performance": [
+      {
+        "hashtag": "sample string",
+        "engagement_score": "sample string",
+        "recommendation": "sample string"
+      }
+    ],
+    "content_mix_suggestion": "sample string"
+  }
+}

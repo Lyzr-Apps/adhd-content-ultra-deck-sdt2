@@ -1,0 +1,23 @@
+{
+  "agent_name": "Post Generator Agent",
+  "agent_id": "699ea592e103ca3c647f322e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "posts": [
+      {
+        "post_title": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "visual_suggestion": "string",
+        "engagement_hook": "string",
+        "cta": "string",
+        "best_posting_time": "string",
+        "platform_notes": "string",
+        "theme_reference": "string"
+      }
+    ],
+    "content_calendar_summary": "string"
+  }
+}

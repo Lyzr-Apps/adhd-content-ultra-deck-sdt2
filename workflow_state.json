@@ -1,0 +1,38 @@
+{
+  "agents": {
+    "content_planning_manager": {
+      "agent_id": "699ea5a7e103ca3c647f3248",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "managed_agents": ["699ea582fef44557ea6f36ce", "699ea592e103ca3c647f322e"]
+    },
+    "theme_analyst": {
+      "agent_id": "699ea582fef44557ea6f36ce",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "rag_id": "699ea572e9e49857cb7b75e8"
+    },
+    "post_generator": {
+      "agent_id": "699ea592e103ca3c647f322e",
+      "type": "sub-agent",
+      "model": "gpt-4.1"
+    },
+    "content_publisher": {
+      "agent_id": "699ea5d29978e27918d727a4",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "tools": ["TWITTER"]
+    },
+    "engagement_optimizer": {
+      "agent_id": "699ea5c2b5af74cec722c9ab",
+      "type": "independent",
+      "model": "gpt-4.1"
+    }
+  },
+  "knowledge_bases": {
+    "adhd_coaching_docs": {
+      "rag_id": "699ea572e9e49857cb7b75e8",
+      "name": "ADHD Coaching Documents"
+    }
+  }
+}
